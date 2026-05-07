@@ -1,0 +1,50 @@
+
+body{
+    background-color: black;
+    color: white;
+    width: 100%;
+    font-family: 'Arial', sans-serif;
+      margin: 0;
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+}
+#root{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+section
+{
+    margin: 50px;
+   
+}
+section div{
+     border: 1px solid white;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  height: 200px;
+    width: 300px;
+    background-color: black;
+    border: 1px solid white;
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.dots i {
+  animation: blink 1.5s infinite both;
+  font-style: normal;
+  font-size: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+

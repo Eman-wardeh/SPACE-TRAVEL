@@ -1,0 +1,30 @@
+.planet{
+    border: 1px solid white;
+    margin: 20px;
+    width: 900px;
+}
+.planet-container{
+    border: 3px dotted white;
+    width: 200px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+.planet-container:hover {
+    outline: none;
+    border: 3px dotted yellowgreen;
+}
+
+.planet-container:focus {
+    outline: none;
+    border: 2px dotted red;
+}
+div h2{
+    margin: 10px;
+}
+

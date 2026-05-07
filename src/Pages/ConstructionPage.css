@@ -1,0 +1,48 @@
+
+.form-container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid white ;
+    
+}
+
+button{
+    border: 1px solid white;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    margin: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+
+
+}
+button:focus {
+    outline: none;
+    border: 2px solid yellowgreen;
+}
+input{
+    border: 1px solid white;
+    margin: 10px;
+    background-color: black;
+    color: white;
+    height: 40px;
+    width: 600px;
+    cursor: pointer;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border: 2px solid yellowgreen;
+}
+textarea{
+    border: 1px solid white;
+    margin: 10px;
+    background-color: black;
+    color: white;
+    height: 200px;
+    width: 600px;
+}
